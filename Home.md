@@ -1,0 +1,1 @@
+该项目主要是在学习elasticsearch技术时练习ES的Java API项目，
